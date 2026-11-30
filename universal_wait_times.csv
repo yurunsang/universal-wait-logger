@@ -903084,3 +903084,63 @@ timestamp,park_id,park,ride,wait_time,is_open,temp_f,wind_speed_mph,rain_probabi
 2026-11-30 03:56:35,334,Epic Universe,Yoshi's Adventure™,0,False,69.2,7.0,37,2026-11-30T08:45
 2026-11-30 03:56:35,334,Epic Universe,Harry Potter and the Battle at the Ministry™,0,False,69.2,7.0,37,2026-11-30T08:45
 2026-11-30 03:56:35,334,Epic Universe,Harry Potter and the Battle at the Ministry™ Single Rider,0,True,69.2,7.0,37,2026-11-30T08:45
+2026-11-30 17:19:40,65,Universal Studios Florida,Trolls Trollercoaster,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,E.T. Adventure,25,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Despicable Me Minion Mayhem™,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Illumination's Villain-Con Minion Blast,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Race Through New York Starring Jimmy Fallon,30,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Revenge of the Mummy,25,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Revenge of the Mummy™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,TRANSFORMERS™: The Ride-3D,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Harry Potter and the Escape from Gringotts™,0,False,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Harry Potter and the Escape from Gringotts™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Hogwarts Express™ - King's Cross Station,20,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Hogwarts™ Express - First Train,0,False,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Hogwarts™ Express - Last Train,0,False,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Ollivanders™ Experience in Diagon Alley™,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,Kang & Kodos' Twirl 'n' Hurl,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,MEN IN BLACK™ Alien Attack!,0,False,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,MEN IN BLACK™ Alien Attack!™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,65,Universal Studios Florida,The Simpsons Ride™,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Jurassic Park River Adventure,0,False,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Jurassic World VelociCoaster,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Pteranodon Flyers,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Skull Island: Reign of Kong,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Doctor Doom's Fearfall®,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Doctor Doom's Fearfall® Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Storm Force Accelatron®,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,The Amazing Adventures of Spider-Man®,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,The Incredible Hulk Coaster®,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,The Incredible Hulk Coaster® Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Caro-Seuss-el™,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,"One Fish, Two Fish, Red Fish, Blue Fish™",5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,The Cat in The Hat™,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,The High in the Sky Seuss Trolley Train Ride!™,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Flight of the Hippogriff™,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Hagrid's Magical Creatures Motorbike Adventure™,45,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Hagrid's Magical Creatures Motorbike Adventure™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Harry Potter and the Forbidden Journey™,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Harry Potter and the Forbidden Journey™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Hogwarts Express™ - Hogsmeade™ Station,20,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Ollivanders™ Experience in Hogsmeade™,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Dudley Do-Right's Ripsaw Falls®,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,64,Islands of Adventure,Popeye & Bluto's Bilge-Rat Barges®,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Constellation Carousel,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Stardust Racers,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Stardust Racers Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Curse of the Werewolf,25,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Curse of the Werewolf Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Monsters Unchained: The Frankenstein Experiment,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Monsters Unchained: The Frankenstein Experiment Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Dragon Racer's Rally,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Fyre Drill,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Hiccup's Wing Gliders,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Meet Toothless and Friends,60,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Bowser Jr. Challenge,5,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Mario Kart™: Bowser's Challenge,20,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Mario Kart™: Bowser's Challenge Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Mine-Cart Madness™,45,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Mine-Cart Madness™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Yoshi's Adventure™,10,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Harry Potter and the Battle at the Ministry™,15,True,73.6,0.9,39,2026-11-30T22:15
+2026-11-30 17:19:40,334,Epic Universe,Harry Potter and the Battle at the Ministry™ Single Rider,0,True,73.6,0.9,39,2026-11-30T22:15
